@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venue Gallery | Raj Darbar A Banquet Palace Patna</title>
+    <!-- Favicon (Browser Tab Icon) -->
+    <link rel="icon" type="image/jpeg" href="unnamed.jpg">
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Take a visual tour of Raj Darbar. View high-quality photos of our grand interior banquet hall stage setup and elegant exterior lawns, lighting, and facade.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Loading Screen -->
+    <div id="page-loader" class="loader-wrapper">
+        <div class="loader-logo">RAJ<span>DARBAR</span></div>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- 2. Floating Header Navigation -->
+    <header class="glass-panel">
+        <a href="index.html" class="logo" id="header-logo-link">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i> RAJ<span>DARBAR</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" id="nav-home">Home</a></li>
+                <li><a href="gallery.html" class="active" id="nav-gallery">Gallery</a></li>
+                <li><a href="services.html" id="nav-services">Services</a></li>
+                <li><a href="contact.html" id="nav-contact">Contact</a></li>
+                <li><a href="devs.html" id="nav-devs">Devs</a></li>
+            </ul>
+        </nav>
+        <a href="tel:8210939781" class="contact-btn-nav btn-call-pulse" id="nav-call-cta">
+            <i class="fa-solid fa-phone"></i> Call to Book
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- 3. Main Body Content -->
+    <main>
+        
+        <section class="section">
+            <div class="gallery-header">
+                <span class="feature-tag">Visual Tour</span>
+                <h2 class="accent-title-center" id="gallery-header-title">Palace Gallery</h2>
+                <p>Explore the stunning setups and architectural beauty of Raj Darbar. Filter through our interior hall setups and grand exterior lawn displays.</p>
+            </div>
+
+            <!-- Filters -->
+            <ul class="gallery-filters">
+                <li><button class="filter-btn active" data-filter="all" id="filter-btn-all">All Photos</button></li>
+                <li><button class="filter-btn" data-filter="interior" id="filter-btn-interior">Interior</button></li>
+                <li><button class="filter-btn" data-filter="exterior" id="filter-btn-exterior">Exterior</button></li>
+            </ul>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid reveal-on-scroll">
+                
+                <!-- Interior: Banquet Hall -->
+                <div class="gallery-item" data-category="interior" id="gallery-item-1">
+                    <img src="./unnamed.jpg" alt="Banquet Stage & Seating Details">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Interior</span>
+                        <div class="gallery-title">Grand Banquet Hall & Stage Setup</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Full Facade -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-2">
+                    <img src="./unnamed (15).jpg" alt="Palace Frontage Night View">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Palace Frontage & Skyline View</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Facade Close -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-3">
+                    <img src="./unnamed (6).jpg" alt="Royal Facade Illuminated">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Royal Palace Facade Illuminated</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Lawn Seating -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-4">
+                    <img src="./unnamed (1).jpg" alt="Outdoor Lawn Seating">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Outdoor Lawn Reception Seating</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Ganesha Entrance -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-5">
+                    <img src="./unnamed (2).jpg" alt="Welcoming Love Sign & Ganesha Decor">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Love Sign & Deity Welcoming setup</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Lawn Details -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-6">
+                    <img src="./unnamed (3).jpg" alt="Lawn Table Decoration Details">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Lawn Dinner Table Detailing</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Buffet Catering -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-7">
+                    <img src="./unnamed (4).jpg" alt="Outdoor Buffet Catering Setup">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Outdoor Buffet Catering & Dining Area</div>
+                    </div>
+                </div>
+
+                <!-- Exterior: Entrance Gate -->
+                <div class="gallery-item" data-category="exterior" id="gallery-item-8">
+                    <img src="./unnamed (5).jpg" alt="Grand Entrance Walkway Setup">
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Exterior</span>
+                        <div class="gallery-title">Grand Entrance Path Setup</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="lightbox">
+            <button class="lightbox-close" aria-label="Close Lightbox" id="lightbox-close-btn">&times;</button>
+            <div class="lightbox-content">
+                <img src="" alt="" class="lightbox-img" id="lightbox-active-img">
+                <div class="lightbox-caption"><p id="lightbox-active-caption"></p></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- 4. Clean Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>RAJ<span>DARBAR</span></h3>
+                <p>A royal palace venue located in Patna, Bihar, offering complete hospitality services for weddings, receptions, and celebrations.</p>
+                <a href="tel:8210939781" class="footer-phone btn-call-pulse" id="footer-call-cta" style="background: var(--accent-gold); color: var(--bg-primary);">
+                    <i class="fa-solid fa-phone-volume"></i> Call to Book: 8210939781
+                </a>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html" id="footer-link-home">Home</a></li>
+                    <li><a href="gallery.html" id="footer-link-gallery">Gallery & Photos</a></li>
+                    <li><a href="services.html" id="footer-link-services">Our Services</a></li>
+                    <li><a href="contact.html" id="footer-link-contact">Contact & Enquiry</a></li>
+                    <li><a href="devs.html" id="footer-link-devs">Developers Page</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Venue Location</h4>
+                <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px; color: var(--text-secondary);">
+                    Lakhpar, Khagaul Road,<br>
+                    Near BMP-16, Phulwari Sharif,<br>
+                    Patna, Bihar - 801505
+                </p>
+                <a href="https://www.justdial.com/Patna/Raj-Darbar-A-Wedding-Palace-BMP-16-Khagaul/0612PX612-X612-190217135551-D1V5_BZDET" target="_blank" style="color: var(--accent-gold); font-size: 0.9rem;" id="footer-link-justdial">
+                    <i class="fa-solid fa-location-arrow"></i> View Justdial Listing
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Raj Darbar. All Rights Reserved.</p>
+            <div class="footer-credit">
+                Built with <i class="fa-solid fa-heart"></i> by <a href="https://beatlabs.oneapp.dev" target="_blank" id="footer-link-creator">BeatLabs</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>

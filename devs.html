@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeatLabs | Developers of Raj Darbar Website</title>
+    <!-- Favicon (Browser Tab Icon) -->
+    <link rel="icon" type="image/jpeg" href="unnamed.jpg">
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Meet BeatLabs, the team of designers and engineers behind the Raj Darbar website. Specialized in UI/UX architecture and scalable backend operations.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Loading Screen -->
+    <div id="page-loader" class="loader-wrapper">
+        <div class="loader-logo">RAJ<span>DARBAR</span></div>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- 2. Floating Header Navigation -->
+    <header class="glass-panel">
+        <a href="index.html" class="logo" id="header-logo-link">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i> RAJ<span>DARBAR</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" id="nav-home">Home</a></li>
+                <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+                <li><a href="services.html" id="nav-services">Services</a></li>
+                <li><a href="contact.html" id="nav-contact">Contact</a></li>
+                <li><a href="devs.html" class="active" id="nav-devs">Devs</a></li>
+            </ul>
+        </nav>
+        <a href="tel:8210939781" class="contact-btn-nav btn-call-pulse" id="nav-call-cta">
+            <i class="fa-solid fa-phone"></i> Call to Book
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- 3. Main Body Content -->
+    <main>
+        
+        <section class="section">
+            <div class="gallery-header">
+                <span class="feature-tag">Engineered By</span>
+                <h2 class="accent-title-center" id="devs-header-title">The Creators</h2>
+                <p>This digital experience was custom-designed and engineered by BeatLabs. We specialize in high-end design systems and scalable custom software.</p>
+            </div>
+
+            <!-- Bash terminal box with roll animations -->
+            <div class="terminal-box reveal-on-scroll" id="dev-terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dot red"></div>
+                    <div class="terminal-dot yellow"></div>
+                    <div class="terminal-dot green"></div>
+                    <div class="terminal-title">bash - beatlabs_profile.json</div>
+                </div>
+                <div class="terminal-body">
+                    <!-- Typewriter writes text in here -->
+                    <div id="terminal-output">guest@beatlabs:~$ _</div>
+                </div>
+            </div>
+
+            <!-- BeatLabs Dev Card Grid (Newly Added) -->
+            <div class="devs-grid" style="margin-top: 50px;">
+                <div class="dev-card glass-panel reveal-on-scroll" id="dev-beatlabs-card">
+                    <div class="dev-logo">BL</div>
+                    <h3>BeatLabs</h3>
+                    <div class="dev-tagline">Frontend UI/UX & Backend Dev</div>
+                    <p class="dev-desc">We design and develop premium custom software, modern high-fidelity web experiences, and scalable cloud solutions that help businesses shine.</p>
+                    <div class="dev-links">
+                        <a href="https://beatlabs.oneapp.dev" target="_blank" class="dev-link-btn" id="dev-link-website">
+                            <i class="fa-solid fa-globe"></i> Website
+                        </a>
+                        <a href="https://instagram.com/_Beat_labs" target="_blank" class="dev-link-btn" id="dev-link-instagram">
+                            <i class="fa-brands fa-instagram"></i> Instagram
+                        </a>
+                        <a href="mailto:beatwave790@gmail.com" class="dev-link-btn" id="dev-link-email">
+                            <i class="fa-solid fa-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;" class="reveal-on-scroll">
+                <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+                <a href="index.html" class="btn btn-secondary">Back to Home</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 4. Clean Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>RAJ<span>DARBAR</span></h3>
+                <p>A royal palace venue located in Patna, Bihar, offering complete hospitality services for weddings, receptions, and celebrations.</p>
+                <a href="tel:8210939781" class="footer-phone btn-call-pulse" id="footer-call-cta" style="background: var(--accent-gold); color: var(--bg-primary);">
+                    <i class="fa-solid fa-phone-volume"></i> Call to Book: 8210939781
+                </a>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html" id="footer-link-home">Home</a></li>
+                    <li><a href="gallery.html" id="footer-link-gallery">Gallery & Photos</a></li>
+                    <li><a href="services.html" id="footer-link-services">Our Services</a></li>
+                    <li><a href="contact.html" id="footer-link-contact">Contact & Enquiry</a></li>
+                    <li><a href="devs.html" id="footer-link-devs">Developers Page</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Venue Location</h4>
+                <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px; color: var(--text-secondary);">
+                    Lakhpar, Khagaul Road,<br>
+                    Near BMP-16, Phulwari Sharif,<br>
+                    Patna, Bihar - 801505
+                </p>
+                <a href="https://www.justdial.com/Patna/Raj-Darbar-A-Wedding-Palace-BMP-16-Khagaul/0612PX612-X612-190217135551-D1V5_BZDET" target="_blank" style="color: var(--accent-gold); font-size: 0.9rem;" id="footer-link-justdial">
+                    <i class="fa-solid fa-location-arrow"></i> View Justdial Listing
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Raj Darbar. All Rights Reserved.</p>
+            <div class="footer-credit">
+                Built with <i class="fa-solid fa-heart"></i> by <a href="https://beatlabs.oneapp.dev" target="_blank" id="footer-link-creator">BeatLabs</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>

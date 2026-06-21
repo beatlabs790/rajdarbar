@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Bookings | Raj Darbar Banquet Palace Patna</title>
+    <!-- Favicon (Browser Tab Icon) -->
+    <link rel="icon" type="image/jpeg" href="unnamed.jpg">
+    <!-- Meta Descriptions for SEO -->
+    <meta name="description" content="Get in touch with Raj Darbar. Send an online booking enquiry or call us directly. Learn about our location near BMP-16, Phulwari Sharif, Patna.">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Loading Screen -->
+    <div id="page-loader" class="loader-wrapper">
+        <div class="loader-logo">RAJ<span>DARBAR</span></div>
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- 2. Floating Header Navigation -->
+    <header class="glass-panel">
+        <a href="index.html" class="logo" id="header-logo-link">
+            <i class="fa-solid fa-hotel" style="color: var(--accent-gold);"></i> RAJ<span>DARBAR</span>
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" id="nav-home">Home</a></li>
+                <li><a href="gallery.html" id="nav-gallery">Gallery</a></li>
+                <li><a href="services.html" id="nav-services">Services</a></li>
+                <li><a href="contact.html" class="active" id="nav-contact">Contact</a></li>
+                <li><a href="devs.html" id="nav-devs">Devs</a></li>
+            </ul>
+        </nav>
+        <a href="tel:8210939781" class="contact-btn-nav btn-call-pulse" id="nav-call-cta">
+            <i class="fa-solid fa-phone"></i> Call to Book
+        </a>
+        <button class="hamburger" aria-label="Toggle navigation" id="mobile-menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <!-- 3. Main Body Content -->
+    <main>
+        
+        <section class="section">
+            <div class="gallery-header">
+                <span class="feature-tag">Reservations</span>
+                <h2 class="accent-title-center" id="contact-header-title">Connect With Us</h2>
+                <p>Plan your upcoming celebration. Fill out our brief booking enquiry form or call us directly to check venue availability and request pricing details.</p>
+            </div>
+
+            <div class="contact-container">
+                
+                <!-- Left: Contact Details -->
+                <div class="contact-info-wrap">
+                    
+                    <!-- Call Card -->
+                    <div class="contact-detail-card glass-panel reveal-on-scroll" id="contact-card-phone">
+                        <div class="contact-detail-icon">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>Direct Inquiry</h4>
+                            <p>Speak to our booking manager directly:</p>
+                            <a href="tel:8210939781" style="font-weight: 600; color: var(--accent-gold); font-size: 1.1rem;">+91 82109 39781</a>
+                        </div>
+                    </div>
+
+                    <!-- Location Card -->
+                    <div class="contact-detail-card glass-panel reveal-on-scroll" id="contact-card-address">
+                        <div class="contact-detail-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>Venue Address</h4>
+                            <p>Lakhpar, Khagaul Road, Near BMP-16, Phulwari Sharif, Patna, Bihar - 801505</p>
+                        </div>
+                    </div>
+
+                    <!-- Listings Card -->
+                    <div class="contact-detail-card glass-panel reveal-on-scroll" id="contact-card-listing">
+                        <div class="contact-detail-icon">
+                            <i class="fa-solid fa-magnifying-glass-location"></i>
+                        </div>
+                        <div class="contact-detail-text">
+                            <h4>Online Listing</h4>
+                            <p>View verified reviews, photos, and ratings:</p>
+                            <a href="https://www.justdial.com/Patna/Raj-Darbar-A-Wedding-Palace-BMP-16-Khagaul/0612PX612-X612-190217135551-D1V5_BZDET" target="_blank" style="color: var(--accent-gold);">Justdial Listing &rarr;</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right: Enquiry Form (redirected to call) -->
+                <div class="contact-form glass-panel reveal-on-scroll" style="position: relative;">
+                    <!-- Call Alert Notice Box -->
+                    <div class="call-to-book-alert">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <div>
+                            <h4>Calling is Required to Book</h4>
+                            <p>To lock event dates and get accurate booking prices, please call our manager directly. Online forms do not secure dates. Call: <strong>+91 82109 39781</strong></p>
+                        </div>
+                    </div>
+
+                    <a href="tel:8210939781" class="btn btn-primary btn-call-pulse" style="width:100%; margin-bottom: 30px;">
+                        <i class="fa-solid fa-phone"></i> Tap to Call & Book Now
+                    </a>
+
+                    <form id="booking-enquiry-form">
+                        <h3 style="margin-bottom: 24px; font-family: var(--font-heading);" id="form-heading">Pre-Register Enquiry</h3>
+                        
+                        <div class="form-group">
+                            <label for="form-name">Your Full Name *</label>
+                            <input type="text" id="form-name" class="form-control" placeholder="e.g. Anil Kumar" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-phone">Mobile Number *</label>
+                            <input type="tel" id="form-phone" class="form-control" placeholder="e.g. 8210939781" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-date">Event Date *</label>
+                            <input type="date" id="form-date" class="form-control" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-event-type">Event Category</label>
+                            <select id="form-event-type" class="form-control" style="background-color: var(--bg-secondary); color: var(--text-primary);">
+                                <option value="wedding">Wedding / Shaadi</option>
+                                <option value="reception">Reception Party</option>
+                                <option value="ring-ceremony">Engagement / Tilak</option>
+                                <option value="other">Other Occasion</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="form-message">Special Requests / Requirements</label>
+                            <textarea id="form-message" class="form-control" placeholder="Write any specific decor preferences, catering choices, or guest lodging requirements here..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-secondary" style="width: 100%; margin-top: 10px;" id="form-submit-btn">Send Offline Request Details</button>
+                    </form>
+                </div>
+
+                <!-- Map Box -->
+                <div class="map-card glass-panel reveal-on-scroll" id="contact-map">
+                    <iframe src="https://maps.google.com/maps?q=Raj%20Darbar%20A%20Wedding%20Palace%20BMP-16%20Khagaul%20Patna&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+            </div>
+
+            <!-- Developers Section -->
+            <div class="dev-section-title reveal-on-scroll">
+                <span class="feature-tag">Our Creators</span>
+                <h2 class="accent-title-center" id="dev-header-title">Developed By</h2>
+            </div>
+            
+            <div class="devs-grid">
+                <div class="dev-card glass-panel reveal-on-scroll" id="dev-beatlabs-card">
+                    <div class="dev-logo">BL</div>
+                    <h3>BeatLabs</h3>
+                    <div class="dev-tagline">Frontend UI/UX & Backend Dev</div>
+                    <p class="dev-desc">We design and develop premium custom software, modern high-fidelity web experiences, and scalable cloud solutions that help businesses shine.</p>
+                    <div class="dev-links">
+                        <a href="https://beatlabs.oneapp.dev" target="_blank" class="dev-link-btn" id="dev-link-website">
+                            <i class="fa-solid fa-globe"></i> Website
+                        </a>
+                        <a href="https://instagram.com/_Beat_labs" target="_blank" class="dev-link-btn" id="dev-link-instagram">
+                            <i class="fa-brands fa-instagram"></i> Instagram
+                        </a>
+                        <a href="mailto:beatwave790@gmail.com" class="dev-link-btn" id="dev-link-email">
+                            <i class="fa-solid fa-envelope"></i> Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- 4. Clean Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>RAJ<span>DARBAR</span></h3>
+                <p>A royal palace venue located in Patna, Bihar, offering complete hospitality services for weddings, receptions, and celebrations.</p>
+                <a href="tel:8210939781" class="footer-phone btn-call-pulse" id="footer-call-cta" style="background: var(--accent-gold); color: var(--bg-primary);">
+                    <i class="fa-solid fa-phone-volume"></i> Call to Book: 8210939781
+                </a>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Navigation</h4>
+                <ul>
+                    <li><a href="index.html" id="footer-link-home">Home</a></li>
+                    <li><a href="gallery.html" id="footer-link-gallery">Gallery & Photos</a></li>
+                    <li><a href="services.html" id="footer-link-services">Our Services</a></li>
+                    <li><a href="contact.html" id="footer-link-contact">Contact & Enquiry</a></li>
+                    <li><a href="devs.html" id="footer-link-devs">Developers Page</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Venue Location</h4>
+                <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px; color: var(--text-secondary);">
+                    Lakhpar, Khagaul Road,<br>
+                    Near BMP-16, Phulwari Sharif,<br>
+                    Patna, Bihar - 801505
+                </p>
+                <a href="https://www.justdial.com/Patna/Raj-Darbar-A-Wedding-Palace-BMP-16-Khagaul/0612PX612-X612-190217135551-D1V5_BZDET" target="_blank" style="color: var(--accent-gold); font-size: 0.9rem;" id="footer-link-justdial">
+                    <i class="fa-solid fa-location-arrow"></i> View Justdial Listing
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Raj Darbar. All Rights Reserved.</p>
+            <div class="footer-credit">
+                Built with <i class="fa-solid fa-heart"></i> by <a href="https://beatlabs.oneapp.dev" target="_blank" id="footer-link-creator">BeatLabs</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Global Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
